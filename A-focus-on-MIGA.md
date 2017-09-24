@@ -1,4 +1,4 @@
-# The Multi-lateral Investment Guarantee Agency was established in 1988
+# The Multilateral Investment Guarantee Agency was established in 1988
 
 Today, MIGA’s mission is straightforward: To promote foreign direct investment into developing countries to support economic growth, reduce poverty and improve people’s lives.
 
