@@ -23,4 +23,10 @@ Key words: Risk mitigation, credit guarantee, loan guarantee, partial risk, all-
 
 * The [ADB](https://www.adb.org/site/private-sector-financing/commercial-cofinancing/guarantees)
 
+* The [EIB](http://www.eib.org/products/blending/guarantees/index.htm)
+
+* The [AfDB](https://www.afdb.org/en/projects-and-operations/financial-products/african-development-fund/guarantees/)
+
+
+
 ![](https://www.researchgate.net/profile/Alina_Averchenkova/publication/297761648/figure/fig3/AS:338580359663619@1457735256904/FIGURE-6-EXAMPLES-OF-RISK-MITIGATION-INSTRUMENTS-OFFERED-BY-WORLD-BANK-GROUP-TO-ALL.png)
