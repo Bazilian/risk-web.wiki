@@ -13,3 +13,6 @@ Bank Guarantees are an effective instrument to mobilize commercial financing for
 * This [Kenya](https://openknowledge.worldbank.org/bitstream/handle/10986/22115/Kenya000first00es0of0IDA0guarantees.pdf?sequence=1) project
 
 * The [Kribi](https://openknowledge.worldbank.org/bitstream/handle/10986/21762/957850BRI00PUB00ADD0SERIES0LW420OKR.pdf?sequence=1) gas project
+
+
+![](http://image.slideserve.com/242346/world-bank-group-financing-and-risk-mitigation-instruments-l.jpg)
