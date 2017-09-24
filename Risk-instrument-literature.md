@@ -1,6 +1,6 @@
 # The risk instrument literature is wide
 
-## Some recent reviews of risk instruments for related areas exists, such as:
+## Some recent reviews of risk instruments for related areas exist, such as:
 
 * A paper on risk instruments for [climate change](https://climatepolicyinitiative.org/publication/mapping-the-world-bank-group-risk-mitigation-instruments-for-climate-change/)
 
