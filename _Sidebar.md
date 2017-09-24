@@ -2,10 +2,10 @@
 
 ## 
 
-[Home][home]
-[Context and Lit][literature]
-[World Bank tools][worldbank]
-[MIGA][miga]
+* [Home][home]
+* [Context and Lit][literature]
+* [World Bank tools][worldbank]
+* [MIGA][miga]
 
 [home]: https://github.com/Bazilian/risk-web/wiki
 [literature]: https://github.com/Bazilian/risk-web/wiki/Risk-instrument-literature
