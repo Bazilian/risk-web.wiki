@@ -15,7 +15,12 @@ Key words: Risk mitigation, credit guarantee, loan guarantee, partial risk, all-
 
 * An [ODI](https://www.odi.org/sites/odi.org.uk/files/odi-assets/publications-opinion-files/9398.pdf) review of such instruments
 
-An "explainer" by [UNDP](http://www.undp.org/content/sdfinance/en/home/solutions/public-guarantees.html) 
+* An "explainer" by [UNDP](http://www.undp.org/content/sdfinance/en/home/solutions/public-guarantees.html) 
 
+### Regional Banks also offer guarantees and other instruments
+
+* The [IADB](http://www.iadb.org/en/about-us/idb-financing/guarantees-,6040.html)
+
+** The [ADB] (https://www.adb.org/site/private-sector-financing/commercial-cofinancing/guarantees) 
 
 ![](https://www.researchgate.net/profile/Alina_Averchenkova/publication/297761648/figure/fig3/AS:338580359663619@1457735256904/FIGURE-6-EXAMPLES-OF-RISK-MITIGATION-INSTRUMENTS-OFFERED-BY-WORLD-BANK-GROUP-TO-ALL.png)
