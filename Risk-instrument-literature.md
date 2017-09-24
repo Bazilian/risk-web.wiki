@@ -1,5 +1,10 @@
 # The risk instrument literature is wide
 
+"Guarantees can mobilize and leverage commercial financing by mitigating and/or protecting risks (such as political, regulatory, and foreign-exchange risk), notably commercial default or political risks. This note focuses on public guarantees, where a government or an international donor agrees to bear some downside risk, typically by assuming a borrower’s debt obligation in the event of a default.
+
+Key words: Risk mitigation, credit guarantee, loan guarantee, partial risk, all-risk, political risk, commercial risk, credit risk (UNDP)"
+  
+
 ## Some recent reviews of risk instruments for related areas exist, such as:
 
 * A paper on risk instruments for [climate change](https://climatepolicyinitiative.org/publication/mapping-the-world-bank-group-risk-mitigation-instruments-for-climate-change/)
@@ -10,6 +15,7 @@
 
 * An [ODI](https://www.odi.org/sites/odi.org.uk/files/odi-assets/publications-opinion-files/9398.pdf) review of such instruments
 
+An "explainer" by [UNDP](http://www.undp.org/content/sdfinance/en/home/solutions/public-guarantees.html) 
 
 
 ![](https://www.researchgate.net/profile/Alina_Averchenkova/publication/297761648/figure/fig3/AS:338580359663619@1457735256904/FIGURE-6-EXAMPLES-OF-RISK-MITIGATION-INSTRUMENTS-OFFERED-BY-WORLD-BANK-GROUP-TO-ALL.png)
