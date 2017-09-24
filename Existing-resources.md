@@ -1,4 +1,4 @@
-# Existing resources on infrastructure-relted risk instruments are numerous
+# Existing resources on infrastructure-related risk instruments are numerous
 
 ## Some World Bank sites include:
 
