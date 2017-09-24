@@ -2,6 +2,13 @@
 
 ## This site will begin to pull together existing resources on risk instruments for projects and policies related to infrastructure development. 
 
-### It will be created as a "wiki", and so users should feel free to refine and augment the work. 
+The types of risks addressed by instruments, include (World Bank, 2017):
+
+* Contractual risk e.g. payment risk, performance risk, etc.
+* Regulatory risk e.g. change in law, negation or cancellation of license, tariff adjustments, etc.
+* Currency risk e.g. convertibility, transferability, etc.
+* Political risk e.g. expropriation, war and civil disturbance, etc.
+
+### It has been created as a wiki, and so users should feel free to refine and augment the work. 
 
 ![Risk and Capital](https://upload.wikimedia.org/wikipedia/en/7/78/Capital_Market_Line.png)
