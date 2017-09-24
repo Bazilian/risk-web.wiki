@@ -9,3 +9,7 @@
 * A slightly wider review by the [OECD](http://www.oecd.org/finance/private-pensions/Infrastructure-Financing-Instruments-and-Incentives.pdf)
 
 * An [ODI](https://www.odi.org/sites/odi.org.uk/files/odi-assets/publications-opinion-files/9398.pdf) review of such instruments
+
+
+
+![](https://www.researchgate.net/profile/Alina_Averchenkova/publication/297761648/figure/fig3/AS:338580359663619@1457735256904/FIGURE-6-EXAMPLES-OF-RISK-MITIGATION-INSTRUMENTS-OFFERED-BY-WORLD-BANK-GROUP-TO-ALL.png)
