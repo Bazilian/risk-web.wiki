@@ -2,6 +2,14 @@
 
 As it has been created as a wiki, users should feel free to refine and augment the work. The current Table of Contents can be found in the sidebar. It is, of course, rapidly evolving. 
 
+Some thoughts on contributing: 
+
+* Keep the contributions concise. 
+* Cite rigorous work only. 
+* Keep the focus on risk instruments in the infrastructure space.
+* Shy away from using non words like "impactful".
+
+
 ## 
 
 This site will begin to pull together existing resources on risk instruments for projects and policies related to infrastructure development. 
