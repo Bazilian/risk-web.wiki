@@ -2,7 +2,19 @@
 
 This page contains some links to work specific to (mostly) the clean energy sector. These are in addition to those cited on other pages of this wiki. 
 
-##
+## 
+The Bank has a [guidance](https://ppp.worldbank.org/public-private-partnership/managing-ppp-risks-a-new-guide-on-guarantees) note on using these instruments in PPP settings. The example first cited in the Sankofa gas project:
+
+> Just two years ago, Ghana was experiencing unstable commodity prices and a deteriorating macroeconomic situation. Yet, through a unique combination of World Bank guarantees nearly $8 billion in private investment was mobilized for the Sankofa Gas Project—the biggest foreign direct investment in Ghana’s history. The transformational project helped address serious energy shortages and put the country on a path to economic growth.
+
+Two more exampes cited are also in the energy sector:
+
+* A combined MIGA/IDA guarantee in Lao PDR for Nam Theun 2 Hydropower Project allowed the largest investment in the country and the largest cross-border project financing in the East Asia and Pacific region.
+
+* An IDA guarantee in Cameroon for the Kribi Gas Power Project enabled local currency financing in a market with little previous experience with local project finance to infrastructure projects.
+
+
+###
 
 Risk instruments are used often in the energy sector. Some discussion of them is included in the following:
 
@@ -14,9 +26,9 @@ Risk instruments are used often in the energy sector. Some discussion of them is
 
 * A [KFW](https://www.kfw-entwicklungsbank.de/Download-Center/PDF-Dokumente-Diskussionsbeitr%C3%A4ge/38_AMD_E.pdf) study on energy and risk investment. 
 
-An [IRENA](https://www.irena.org/DocumentDownloads/Publications/IRENA_Risk_Mitigation_and_Structured_Finance_2016.pdf) report on risk in the RE sector. 
+* An [IRENA](https://www.irena.org/DocumentDownloads/Publications/IRENA_Risk_Mitigation_and_Structured_Finance_2016.pdf) report on risk in the RE sector. 
 
-###
+####
 
 
 In many cases the clean energy sector is conflated with climate change investment. 
