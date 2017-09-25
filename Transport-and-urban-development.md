@@ -1,6 +1,8 @@
 # 
 The transport and urban development sectors are also ripe for using pubic risk instruments. 
 
+![](http://www.gla.ac.uk/media/media_305515_en.png)
+
 ##
 
 Several European institutions such as the [EC](https://ec.europa.eu/transport/themes/infrastructure/ten-t-guidelines/project-funding/financial-instruments_en) and [EIB](http://www.eib.org/projects/sectors/transport/index.htm) have instruments in place in these sectors. Other European instruments are highlighted [here](https://www.fi-compass.eu/news/2016/07/new-shelf-financial-instruments-business-and-urban-development). 
