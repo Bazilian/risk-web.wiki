@@ -14,7 +14,7 @@ An enormous array of information on costs and uses of private bank guarantees ex
 * How much does a guarantee [cost](https://www.quora.com/How-much-does-a-bank-guarantee-cost). 
 * Fees and changes from [HSBC](www.hsbc.com.au/1/PA_1_2_S5/content/australia/.../guarantee-fees-charges.pdf). 
 * Guarantee description from [Westpac](https://www.westpac.com.au/business-banking/business-loans/.../bank-guarantee/). 
-* A [Business Standard](www.business-standard.com › PF › Features › Entrepreneurs) definition. 
+* An [Article](http://wap.business-standard.com/article-amp/pf/how-bank-guarantees-work-110082900033_1.html) from the Business Standard.  
 
 
 
