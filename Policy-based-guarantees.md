@@ -10,9 +10,7 @@ Public sector program involving structural, institutional, or social policies an
 
 ###
 
-The types of risk covered are: 
-
-Credit risk of sovereign government regardless of cause of default.
+The types of risk covered are credit risk of sovereign government regardless of cause of default.
 
 The IBRD Bank PBG description can be found [here](http://siteresources.worldbank.org/INTGUARANTEES/Resources/IBRDPBG.pdf).
 
