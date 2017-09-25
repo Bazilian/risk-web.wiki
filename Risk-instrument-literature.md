@@ -2,9 +2,8 @@
 
 One useful definition of guarantees comes from UNDP:
 
-"Guarantees can mobilize and leverage commercial financing by mitigating and/or protecting risks (such as political, regulatory, and foreign-exchange risk), notably commercial default or political risks. This note focuses on public guarantees, where a government or an international donor agrees to bear some downside risk, typically by assuming a borrower’s debt obligation in the event of a default.
+> Guarantees can mobilize and leverage commercial financing by mitigating and/or protecting risks (such as political, regulatory, and foreign-exchange risk), notably commercial default or political risks. This note focuses on public guarantees, where a government or an international donor agrees to bear some downside risk, typically by assuming a borrower’s debt obligation in the event of a default.
 
-Key words: Risk mitigation, credit guarantee, loan guarantee, partial risk, all-risk, political risk, commercial risk, credit risk"
   
 
 ## Recent reviews of risk instruments for development.
