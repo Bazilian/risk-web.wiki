@@ -7,11 +7,17 @@ The Bank has a [guidance](https://ppp.worldbank.org/public-private-partnership/m
 
 > Just two years ago, Ghana was experiencing unstable commodity prices and a deteriorating macroeconomic situation. Yet, through a unique combination of World Bank guarantees nearly $8 billion in private investment was mobilized for the Sankofa Gas Project—the biggest foreign direct investment in Ghana’s history. The transformational project helped address serious energy shortages and put the country on a path to economic growth.
 
-Two more exampes cited are also in the energy sector:
+Two more exampes cited are also in the energy sector PPP work:
 
 * A combined MIGA/IDA guarantee in Lao PDR for Nam Theun 2 Hydropower Project allowed the largest investment in the country and the largest cross-border project financing in the East Asia and Pacific region.
 
 * An IDA guarantee in Cameroon for the Kribi Gas Power Project enabled local currency financing in a market with little previous experience with local project finance to infrastructure projects.
+
+The electricity sector has numerous examples, including:
+
+* A project in [Nigeria](http://projects.worldbank.org/P120207/nigeria-power-sector-guarantees-project?lang=en). 
+
+*And several listed in a [MIGA](https://www.miga.org/documents/powerbrief.pdf) brief. 
 
 
 ###
