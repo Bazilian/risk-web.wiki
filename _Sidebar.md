@@ -1,13 +1,13 @@
 # Contents
 
 ## 
-
 * [Home][home]
 * [Context and Lit][literature]
 * [World Bank tools][worldbank]
 * [MIGA][miga]
 * [Risk guarantees][riskguarantees]
 * [Credit guarantees][creditguarantees]
+* [Policy-based guarantees][policyguarantees]
 
 [home]: https://github.com/Bazilian/risk-web/wiki
 [literature]: https://github.com/Bazilian/risk-web/wiki/Risk-instrument-literature
@@ -15,3 +15,4 @@
 [miga]: https://github.com/Bazilian/risk-web/wiki/A-focus-on-MIGA
 [riskguarantees]: https://github.com/Bazilian/risk-web/wiki/Risk-guarantees
 [creditguarantees]: https://github.com/Bazilian/risk-web/wiki/Credit-guarantees
+[policyguarantees]: https://github.com/Bazilian/risk-web/wiki/Policy-based-guarantees
