@@ -1,6 +1,6 @@
-# Existing resources on infrastructure-related risk instruments are numerous
+# The world Bank Group offers several type of instruments.
 
-Through its Guarantee Program, the World Bank aims to:
+These cover different risk categories, and different borrower/investor classes. Through its Guarantee Program, the World Bank aims to:
 
 * Mobilize private investment (equity and debt) for strategic projects or sector support
 * Mitigate key government-related risks to enable financial viability and bankability
