@@ -1,4 +1,4 @@
-# The world Bank Group offers several type of instruments.
+# The World Bank Group offers several type of instruments.
 
 These cover different risk categories, and different borrower/investor classes. Through its Guarantee Program, the World Bank aims to:
 
