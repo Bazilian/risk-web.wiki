@@ -17,7 +17,7 @@ The electricity sector has numerous examples, including:
 
 * A project in [Nigeria](http://projects.worldbank.org/P120207/nigeria-power-sector-guarantees-project?lang=en). 
 
-*And several listed in a [MIGA](https://www.miga.org/documents/powerbrief.pdf) brief. 
+* Several projects listed in a [MIGA](https://www.miga.org/documents/powerbrief.pdf) brief. 
 
 
 ###
