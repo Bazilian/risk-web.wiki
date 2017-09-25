@@ -1,6 +1,6 @@
 # Welcome to the risk instrument wiki!
 
-The Table of Contents can be found in the sidebar. It is, of course, rapidly evolving. 
+As it has been created as a wiki, users should feel free to refine and augment the work. The current Table of Contents can be found in the sidebar. It is, of course, rapidly evolving. 
 
 ## 
 
@@ -13,9 +13,6 @@ The types of risks addressed by instruments, include (World Bank, 2017):
 * Currency risk e.g. convertibility, transferability, etc.
 * Political risk e.g. expropriation, war and civil disturbance, etc.
 
-### 
-
-As it has been created as a wiki, users should feel free to refine and augment the work. 
 
 ####
 
