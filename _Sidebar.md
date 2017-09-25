@@ -1,6 +1,5 @@
 # Contents
 
-## 
 * [Home][home]
 * [Context and Lit][literature]
 * [World Bank tools][worldbank]
