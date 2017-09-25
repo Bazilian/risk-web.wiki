@@ -1,6 +1,10 @@
 # Welcome to the risk instrument wiki!
 
-## This site will begin to pull together existing resources on risk instruments for projects and policies related to infrastructure development. 
+The Table of Contents can be found in the sidebar. It is, of course, rapidly evolving. 
+
+## 
+
+This site will begin to pull together existing resources on risk instruments for projects and policies related to infrastructure development. 
 
 The types of risks addressed by instruments, include (World Bank, 2017):
 
