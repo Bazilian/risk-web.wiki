@@ -7,7 +7,7 @@ Some thoughts on contributing:
 * Keep the contributions concise. 
 * Cite rigorous work only. 
 * Keep the focus on risk instruments in the infrastructure space.
-* Shy away from using non-words like "impactful", or cliches about leveraging the power of the private sector.  
+* Grammar and syntax matter.  
 
 
 ## 
