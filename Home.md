@@ -13,7 +13,11 @@ The types of risks addressed by instruments, include (World Bank, 2017):
 * Currency risk e.g. convertibility, transferability, etc.
 * Political risk e.g. expropriation, war and civil disturbance, etc.
 
-### It has been created as a wiki, and so users should feel free to refine and augment the work. 
+### 
+
+As it has been created as a wiki, users should feel free to refine and augment the work. 
+
+####
 
 ![Risk and Capital](https://upload.wikimedia.org/wikipedia/en/7/78/Capital_Market_Line.png)
 
