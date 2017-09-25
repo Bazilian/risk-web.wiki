@@ -10,6 +10,6 @@ Risk instruments are used often in the energy sector. Some discussion of them is
 
 * A [CPI](https://climatepolicyinitiative.org/publication/risk-mitigation-instruments-for-renewable-energy-in-developing-countries-a-case-study-on-hydropower-in-africa/) report on hydropower in Africa.  
 
-* A [UNDP] (http://www.undp.org/content/dam/undp/library/Environment%20and%20Energy/Climate%20Strategies/UNDP%20Derisking%20Renewable%20Energy%20Investment%20-%20Full%20Report%20(April%202013).pdf) report on derisking RE investment. 
+* A [UNDP](http://www.undp.org/content/dam/undp/library/Environment%20and%20Energy/Climate%20Strategies/UNDP%20Derisking%20Renewable%20Energy%20Investment%20-%20Full%20Report%20(April%202013).pdf) report on derisking RE investment. 
 
 * A [KFW](https://www.kfw-entwicklungsbank.de/Download-Center/PDF-Dokumente-Diskussionsbeitr%C3%A4ge/38_AMD_E.pdf) study on energy and risk investment. 
