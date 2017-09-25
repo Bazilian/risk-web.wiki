@@ -2,7 +2,11 @@
 
 As it has been created as a wiki, users should feel free to refine and augment the work. The current Table of Contents can be found in the sidebar. It is, of course, rapidly evolving. 
 
-Some thoughts on contributing: 
+**This is an informal site, which I (MB) produced solely to share some links and foundational material on the topic. It is also a means for me to earn how to use GitHub better.** 
+
+Some other work, on open-source energy modelling, I am involved with also makes use of GitHub for code storage and sharing. That site is [here](https://github.com/KTH-dESA/OSeMOSYS).  
+
+Some thoughts on contributing to this wiki: 
 
 * Keep the contributions concise. 
 * Cite rigorous work only. 
