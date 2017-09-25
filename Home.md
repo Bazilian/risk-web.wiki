@@ -18,4 +18,4 @@ The types of risks addressed by instruments, include (World Bank, 2017):
 
 ![Risk and Capital](https://upload.wikimedia.org/wikipedia/en/7/78/Capital_Market_Line.png)
 
-_Any findings, interpretations, and conclusions expressed in this wiki do not necessarily reflect the views of the World Bank, the Executive Directors of the World Bank or the governments they represent. The World Bank does not guarantee the accuracy of the data included in this work._
+> _Any findings, interpretations, and conclusions expressed in this wiki do not necessarily reflect the views of the World Bank, the Executive Directors of the World Bank or the governments they represent. The World Bank does not guarantee the accuracy of the data included in this work._
