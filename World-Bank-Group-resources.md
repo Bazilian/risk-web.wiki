@@ -24,3 +24,4 @@ Bank Guarantees are an effective instrument to mobilize commercial financing for
 
 
 ![](http://image.slideserve.com/242346/world-bank-group-financing-and-risk-mitigation-instruments-l.jpg)
+
