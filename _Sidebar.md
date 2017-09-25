@@ -8,7 +8,7 @@
 * [Risk guarantees][riskguarantees]
 * [Credit guarantees][creditguarantees]
 * [Policy-based guarantees][policyguarantees]
-* [The Energy sector][energysector]
+* [The energy sector][energysector]
 
 [home]: https://github.com/Bazilian/risk-web/wiki
 [literature]: https://github.com/Bazilian/risk-web/wiki/Risk-instrument-literature
