@@ -9,7 +9,7 @@
 * [Policy-based guarantees][policyguarantees]
 * [The energy sector][energysector]
 * [Transport and urban development][transport]
-* [Private sector guarantees][privatesector]
+* [Private sector][privatesector]
 
 [home]: https://github.com/Bazilian/risk-web/wiki
 [literature]: https://github.com/Bazilian/risk-web/wiki/Risk-instrument-literature
