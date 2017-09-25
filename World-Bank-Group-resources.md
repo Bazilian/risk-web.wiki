@@ -3,11 +3,11 @@
 They cover different risk categories, and different borrower/investor classes. 
 
 > Through its Guarantee Program, the World Bank aims to:
-* Mobilize private investment (equity and debt) for strategic projects or sector support
-* Mitigate key government-related risks to enable financial viability and bankability
-* Enhance the credit quality of sovereign and sub-sovereign obligors to achieve acceptable or affordable levels
-* Reduce costs and improve financing terms for projects and governments
-* Ensure long-term sustainability of projects
+> * Mobilize private investment (equity and debt) for strategic projects or sector support
+> * Mitigate key government-related risks to enable financial viability and bankability
+> * Enhance the credit quality of sovereign and sub-sovereign obligors to achieve acceptable or affordable levels
+> * Reduce costs and improve financing terms for projects and governments
+> * Ensure long-term sustainability of projects
 
 > Bank Guarantees are an effective instrument to mobilize commercial financing for development purposes. As of 2015, 34 guarantee transactions utilizing US$4 billion in IBRD/IDA commitments supported mobilization of US$12.6 billion of commercial financing plus US$18.6 billion of public financing. In addition, 19 guarantee transactions utilizing US$3.7 billion in IBRD/IDA commitments have been approved by the World Bank Board and are in the final negotiations with private financiers. These 19 transactions are expected to mobilize US$16 billion in commercial financing.
 
